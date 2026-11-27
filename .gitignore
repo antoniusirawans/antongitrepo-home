@@ -1,0 +1,49 @@
+# Secrets - JANGAN PERNAH commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+id_rsa*
+id_ed25519*
+secrets/
+credentials*.json
+*.token
+
+# Database / data tenant / backup
+*.sql
+*.sql.gz
+*.dump
+*.sqlite
+*.sqlite3
+*.db
+*.bak
+*.rdb
+data/
+db-data/
+backups/
+uploads/
+storage/
+
+# Log
+*.log
+logs/
+
+# Dependency / build
+node_modules/
+vendor/
+__pycache__/
+*.pyc
+.venv/
+dist/
+build/
+.next/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
